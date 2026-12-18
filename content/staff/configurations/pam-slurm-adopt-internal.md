@@ -96,3 +96,9 @@ As a normal user (`testuser`, added to `tuscany-users` group), from the login no
 | `nproc` in that session | Matches the cores allocated on the node |
 | Job ends | Session is closed |
 | Admin login without a job | Allowed |
+
+## To Do
+
+{{< callout type="error" >}}
+Probably for a further hardening I would like to also add to PAM module a stricter configuration of the options [`action_generic_failure`](https://slurm.schedmd.com/pam_slurm_adopt.html#action_generic_failure) and [`action_adopt_failure`](https://slurm.schedmd.com/pam_slurm_adopt.html#action_adopt_failure).
+{{< /callout >}}
